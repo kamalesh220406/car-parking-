@@ -1,0 +1,20 @@
+# Node dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables
+server/.env
+
+# Java compiled binaries
+*.class
+
+# Databases & local builds
+*.sqlite
+*.db
+client/dist/
+
+# JDK binaries & temporary downloads
+jdk.zip
+jdk-17/
+temp_jdk/
